@@ -1,0 +1,10 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gold" x2=".45" y2="1"><stop stop-color="#fff8d2"/><stop offset=".42" stop-color="#fbd98d"/><stop offset=".75" stop-color="#ce9045"/><stop offset="1" stop-color="#ffe9a4"/></linearGradient>
+ <radialGradient id="felt"><stop stop-color="#125849"/><stop offset="1" stop-color="#08201e"/></radialGradient>
+</defs>
+<rect width="62" height="62" x="1" y="1" rx="15" fill="url(#felt)" stroke="url(#gold)" stroke-width="2"/>
+<rect width="54" height="54" x="5" y="5" rx="12" fill="none" stroke="#e5be7955"/>
+<path fill="url(#gold)" fill-rule="evenodd" d="M32 9C26 17 12 24 12 35C12 46 25 49 30 40Q29 48 23 53H41Q35 48 34 40C39 49 52 46 52 35C52 24 38 17 32 9ZM32 20Q31 30 24 32Q31 34 32 43Q33 34 40 32Q33 30 32 20Z"/>
+<path d="M12 11h5l-5 5Zm40 0h-5l5 5ZM12 53h5l-5-5Zm40 0h-5l5-5Z" fill="#f2c678"/>
+</svg>

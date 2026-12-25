@@ -1,0 +1,13 @@
+{
+  "name": "casino-lite",
+  "private": true,
+  "type": "module",
+  "description": "Single-player 3D blackjack with Three.js and a server-side dealer.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/local.ts",
+    "test": "node --test"
+  }
+}

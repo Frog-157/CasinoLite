@@ -1,0 +1,16 @@
+{
+  "name": "casino-lite-blackjack",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource/cinzel": "^5.2.0",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@letele/playing-cards": "0.1.0"
+  }
+}
